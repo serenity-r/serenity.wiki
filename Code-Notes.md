@@ -2,6 +2,21 @@
 
 ### How does a Shiny app get bundled in an R package? 
 
+#### Option 1 (current)
+
+Create files `ui.R` (with function `ui`) and `server.R` (with function `server`) in `/R`.  Within the `serenity` function, call
+```r
+shiny::shinyApp(ui = ui(), server = server)
+```
+
+This is based on the following article:  
+* [Save your app as a function](https://shiny.rstudio.com/articles/function.html).  This is a little dated (JUL 2014), but it states
+> **Easy to share** - you can share your apps with other R users just as you would share functions. For example, you can put your apps in an R package very easily.
+
+I prefer this method over Option 2 below as _all of the R code is in the `/R` directory_.  Also, there was some confusion on how functions from `/R` needed to be exported for use in `/inst/app`.  More specifically, there was some difficulty getting `shinydashboard` to load.
+
+#### Option 2 (Radiant uses this)
+
 * Put all functions that support the application in `/R`, as well as the file `serenity.R` that has the function `serenity` given by
 ```r
 serenity <- function() {
