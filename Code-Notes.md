@@ -1,11 +1,25 @@
-## TOC
-* [Global Options](#global-options)
-* [File I/O](#file-io)
-* [Debugging](#debugging)
-* [Serenity State](#serenity-state)
-  * [Shiny Bookmarking](#shiny-bookmarking)
-* [Javascript and R](#javascript-and-r)
-* [Icons](#icons)
+## Code Organization
+
+### How does a Shiny app get bundled in an R package? 
+
+* Put all functions that support the application in `/R`, as well as the file `serenity.R` that has the function `serenity` given by
+```r
+serenity <- function() {
+  message("Starting Serenity ...")
+  if (!"package:serenity" %in% search()) {
+    if (!suppressMessages(require(serenity)))
+      stop("Calling serenity start function but serenity is not installed.")
+  }
+  shiny::runApp(system.file("app", package = "serenity"), launch.browser = TRUE)
+}
+```
+* Put all Shiny relevant files (such as `ui.R`, `server.R`, and `global.R`) in `/inst/app`.
+
+**Note**:  You must `export` the functions from `/R` in order for code in the `/inst/app` directory to use it!!
+
+This organization is based on the following articles:
+* [Supplementing your R package with a Shiny app - Dean Attali](http://deanattali.com/2015/04/21/r-package-shiny-app/):  While this says _supplementing_, the general code organization is the same as recommended in the next bullet point Stack Overflow question:
+* [developing shiny app as a package and deploying it to shiny server](https://stackoverflow.com/questions/37830819/developing-shiny-app-as-a-package-and-deploying-it-to-shiny-server)
 
 ## File I/O
 
