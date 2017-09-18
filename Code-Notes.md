@@ -13,7 +13,7 @@ This is based on the following article:
 * [Save your app as a function](https://shiny.rstudio.com/articles/function.html).  This is a little dated (JUL 2014), but it states
 > **Easy to share** - you can share your apps with other R users just as you would share functions. For example, you can put your apps in an R package very easily.
 
-I prefer this method over Option 2 below as _all of the R code is in the `/R` directory_.  Also, there was some confusion on how functions from `/R` needed to be exported for use in `/inst/app`.  More specifically, there was some difficulty getting `shinydashboard` to load.
+I prefer this method over Option 2 below as _all of the R code is in the `/R` directory_.  Also, there was some confusion on how functions from `/R` needed to be exported for use in `/inst/app`.  More specifically, there was some difficulty getting `shinydashboard` to load.  Am I missing something?  Probably.  Waiting for the real reason why I have to use Option 2...
 
 #### Option 2 (Radiant uses this)
 
