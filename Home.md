@@ -60,6 +60,10 @@ Handle NetLogo output from BehaviorSpace simulations.  For example, parse header
   * [NetLogo-Rserv-Extension](http://rserve-ext.sourceforge.net/): Recommend with RNetLogo.  
   * [NetLogo-R-Extension](http://r-ext.sourceforge.net/)
 
+### Other Software for inspiration
+
+* [KBase](http://kbase.us/): A collaborative, open environment for systems biology of plants, microbes and their communities
+
 ### Other
 
 * Integrate Whitlock & Schluter data and examples.  
