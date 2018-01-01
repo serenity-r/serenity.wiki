@@ -1,6 +1,11 @@
 # Notes
 For now this wiki will be general notes and ideas.  Structure will come later as needed!
 
+## Wireframing
+Currently choosing between the following wireframing tools:
+* [Moqups](https://moqups.com/)
+* [Axure](http://www.axure.com/)
+
 ## Main UI structure
 I would like the structure/UI of the program to follow in some sense the data life cycle.  In other words, the data should take center stage somehow with best practices built in.  One idea:  should tabs follow the [R for Data Science](http://r4ds.had.co.nz/introduction.html#what-you-will-learn) life cycle?
 ![Data Life Cycle](http://r4ds.had.co.nz/diagrams/data-science.png)
