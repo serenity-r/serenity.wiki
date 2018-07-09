@@ -9,6 +9,7 @@
   - [Session clientData](http://shiny.rstudio.com/articles/client-data.html)
   - [Useful packages for Shiny Dev](http://enhancedatascience.com/2017/07/10/the-packages-you-need-for-your-r-shiny-application/)
   - [rclipboard](https://cran.r-project.org/web/packages/rclipboard/index.html)
+  - [Intro to Shiny](https://www.safaribooksonline.com/library/view/introduction-to-shiny/9781491959558/)
 - [R for Data Science](http://r4ds.had.co.nz/)
 - [Advanced R](http://adv-r.had.co.nz/)
 - [Tidyverse](http://tidyverse.org/)
