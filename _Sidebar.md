@@ -27,11 +27,12 @@
 - [onStaticRenderComplete: Execute JavaScript code after static render](https://rdrr.io/cran/htmlwidgets/man/onStaticRenderComplete.html)
 - [Sending data from client to server and back using shiny](https://ryouready.wordpress.com/2013/11/20/sending-data-from-client-to-server-and-back-using-shiny/)
 - [Which Shiny hammer to use?](https://stackoverflow.com/questions/37992147/r-shiny-which-hammer-straight-shiny-flexdashboard-or-shinydashboard)
+- [Images in selectInput labels](https://shiny.rstudio.com/gallery/selectize-rendering-methods.html)
 ### Shiny: Advanced
 - [Debugging in Shiny](https://shiny.rstudio.com/articles/debugging.html)
 - [Session clientData](http://shiny.rstudio.com/articles/client-data.html)
 - [R Shiny Modules](https://shiny.rstudio.com/articles/modules.html)
-- [Selectize vs Select](https://shiny.rstudio.com/articles/selectize.html): Images in labels!
+- [Selectize vs Select](https://shiny.rstudio.com/articles/selectize.html)
 
 ## ggplot
 - [ggplot2 Main Reference](https://ggplot2.tidyverse.org/)
