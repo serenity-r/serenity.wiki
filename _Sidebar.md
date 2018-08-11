@@ -35,8 +35,9 @@
 ## ggplot
 - [ggplot2 Main Reference](https://ggplot2.tidyverse.org/)
 - [ggplot2 Quick Reference](http://sape.inf.usi.ch/quick-reference/ggplot2)
-- [ggplot Book](https://www.springer.com/us/book/9780387981413)
+- [ggplot Book](https://www.amazon.com/ggplot2-Elegant-Graphics-Data-Analysis/dp/331924275X)
 - [Aesthetic Specifications](https://ggplot2.tidyverse.org/articles/ggplot2-specs.html)
+- Constant vs Mapping: See [Section 5.4.2: Settings vs Mapping](https://www.amazon.com/ggplot2-Elegant-Graphics-Data-Analysis/dp/331924275X)
 - [Example: GUI to code](https://github.com/serenity-r/ggplotgui/blob/master/R/ggplot_shiny.R#L529)
 
 ## HTMLWidgets
