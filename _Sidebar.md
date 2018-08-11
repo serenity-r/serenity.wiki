@@ -33,6 +33,7 @@
 - [Session clientData](http://shiny.rstudio.com/articles/client-data.html)
 - [R Shiny Modules](https://shiny.rstudio.com/articles/modules.html)
 - [Selectize vs Select](https://shiny.rstudio.com/articles/selectize.html)
+- [binding/unbinding from JS](https://stackoverflow.com/questions/36340402/limit-shiny-unbindall-and-bindall-only-to-and-html-element)
 
 ## ggplot
 - [ggplot2 Main Reference](https://ggplot2.tidyverse.org/)
