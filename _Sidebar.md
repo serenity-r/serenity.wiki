@@ -5,7 +5,6 @@
 - [R for Data Science](http://r4ds.had.co.nz/)
 - [Advanced R](http://adv-r.had.co.nz/)
 - [Tidyverse](http://tidyverse.org/)
-- [ggplot Book](https://www.springer.com/us/book/9780387981413)
 - [Profiling Apps](https://blog.rstudio.org/2016/05/23/profiling-with-rstudio-and-profvis/)
 
 ## [Shiny](https://shiny.rstudio.com/)
@@ -25,6 +24,15 @@
 - [Style your apps with CSS](https://shiny.rstudio.com/articles/css.html)
 - [Reactive discussion](https://github.com/rstudio/shiny/issues/1496)
 - [Shiny in RMarkdown in Shiny](https://github.com/vnijs/shiny-site)
+- [rstudio/shiny-examples](https://github.com/rstudio/shiny-examples)
+### Tips and Tricks
+- [onStaticRenderComplete: Execute JavaScript code after static render](https://rdrr.io/cran/htmlwidgets/man/onStaticRenderComplete.html)
+- [Sending data from client to server and back using shiny](https://ryouready.wordpress.com/2013/11/20/sending-data-from-client-to-server-and-back-using-shiny/)
+
+## ggplot
+- [ggplot2 Main Reference](https://ggplot2.tidyverse.org/)
+- [ggplot2 Quick Reference](http://sape.inf.usi.ch/quick-reference/ggplot2)
+- [ggplot Book](https://www.springer.com/us/book/9780387981413)
 
 ## HTMLWidgets
 - [htmlwidgets for R](http://www.htmlwidgets.org/)
@@ -33,8 +41,8 @@
 
 ## Tools and Packages
 - [PhosphorJS: Web app helper scripts](http://phosphorjs.github.io/)
-- [daattali/shinyForms](https://github.com/daattali/shinyforms)
+- [daattali/shinyforms](https://github.com/daattali/shinyforms)
+- [daattali/colourpicker](https://github.com/daattali/colourpicker)
 
 ## Other Viz Apps
 - [Deducer (R GUI)](http://www.deducer.org/pmwiki/index.php?n=Main.DeducerManual)
-
