@@ -31,6 +31,7 @@
 - [Debugging in Shiny](https://shiny.rstudio.com/articles/debugging.html)
 - [Session clientData](http://shiny.rstudio.com/articles/client-data.html)
 - [R Shiny Modules](https://shiny.rstudio.com/articles/modules.html)
+- [Selectize vs Select](https://shiny.rstudio.com/articles/selectize.html): Images in labels!
 
 ## ggplot
 - [ggplot2 Main Reference](https://ggplot2.tidyverse.org/)
