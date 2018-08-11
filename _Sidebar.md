@@ -2,37 +2,42 @@
 
 ## General References
 - [R Packages](http://r-pkgs.had.co.nz/)
+- [R Package Development (Videos)](https://www.youtube.com/playlist?list=PLk3B5c8iCV-T4LM0mwEyWIunIunLyEjqM)
 - [R for Data Science](http://r4ds.had.co.nz/)
-- [Advanced R](http://adv-r.had.co.nz/)
 - [Tidyverse](http://tidyverse.org/)
 - [Profiling Apps](https://blog.rstudio.org/2016/05/23/profiling-with-rstudio-and-profvis/)
 
+## [Advanced R](http://adv-r.had.co.nz/)
+- [Tidy evaluation, most common actions](https://edwinth.github.io/blog/dplyr-recipes/)
+- [Tidy Eval Intro Video](https://www.rstudio.com/resources/webinars/tidy-eval/)
+- [The Roots of Quotation](https://milesmcbain.xyz/the-roots-of-quotation/)
+
 ## [Shiny](https://shiny.rstudio.com/)
-- [R Shiny Reference](https://shiny.rstudio.com/reference/shiny/latest/)
-- [R Shiny Modules](https://shiny.rstudio.com/articles/modules.html)
-- [Reactivity: An Overview](https://shiny.rstudio.com/articles/reactivity-overview.html)
-- [Dynamic UI](https://shiny.rstudio.com/articles/dynamic-ui.html)
-- [Debugging in Shiny](https://shiny.rstudio.com/articles/debugging.html)
-- [Session clientData](http://shiny.rstudio.com/articles/client-data.html)
-- [Useful packages for Shiny Dev](http://enhancedatascience.com/2017/07/10/the-packages-you-need-for-your-r-shiny-application/)
-- [rclipboard](https://cran.r-project.org/web/packages/rclipboard/index.html)
 - [Intro to Shiny](https://www.safaribooksonline.com/library/view/introduction-to-shiny/9781491959558/)
-- [AdminLTE bootstrap](https://adminlte.io/themes/AdminLTE/index2.html)
-- [Which Shiny hammer to use?](https://stackoverflow.com/questions/37992147/r-shiny-which-hammer-straight-shiny-flexdashboard-or-shinydashboard)
-- [jQuery UI for Shiny](https://github.com/Yang-Tang/shinyjqui)
-- [Crosstalk (Linking plots)](https://rstudio.github.io/crosstalk/)
-- [Style your apps with CSS](https://shiny.rstudio.com/articles/css.html)
-- [Reactive discussion](https://github.com/rstudio/shiny/issues/1496)
-- [Shiny in RMarkdown in Shiny](https://github.com/vnijs/shiny-site)
+- [R Shiny Reference](https://shiny.rstudio.com/reference/shiny/latest/)
 - [rstudio/shiny-examples](https://github.com/rstudio/shiny-examples)
-### Tips and Tricks
+- [Dynamic UI](https://shiny.rstudio.com/articles/dynamic-ui.html)
+- [AdminLTE bootstrap](https://adminlte.io/themes/AdminLTE/index2.html)
+- [Style your apps with CSS](https://shiny.rstudio.com/articles/css.html)
+### Shiny: Reactivity
+- [Reactivity: An Overview](https://shiny.rstudio.com/articles/reactivity-overview.html)
+- [Effective Reactive Programming (Videos)](https://www.rstudio.com/resources/videos/effective-reactive-programming/)
+- [Reactive discussion](https://github.com/rstudio/shiny/issues/1496)
+### Shiny: Tips & Tricks
 - [onStaticRenderComplete: Execute JavaScript code after static render](https://rdrr.io/cran/htmlwidgets/man/onStaticRenderComplete.html)
 - [Sending data from client to server and back using shiny](https://ryouready.wordpress.com/2013/11/20/sending-data-from-client-to-server-and-back-using-shiny/)
+- [Which Shiny hammer to use?](https://stackoverflow.com/questions/37992147/r-shiny-which-hammer-straight-shiny-flexdashboard-or-shinydashboard)
+### Shiny: Advanced
+- [Debugging in Shiny](https://shiny.rstudio.com/articles/debugging.html)
+- [Session clientData](http://shiny.rstudio.com/articles/client-data.html)
+- [R Shiny Modules](https://shiny.rstudio.com/articles/modules.html)
 
 ## ggplot
 - [ggplot2 Main Reference](https://ggplot2.tidyverse.org/)
 - [ggplot2 Quick Reference](http://sape.inf.usi.ch/quick-reference/ggplot2)
 - [ggplot Book](https://www.springer.com/us/book/9780387981413)
+- [Aesthetic Specifications](https://ggplot2.tidyverse.org/articles/ggplot2-specs.html)
+- [Example: GUI to code](https://github.com/serenity-r/ggplotgui/blob/master/R/ggplot_shiny.R#L529)
 
 ## HTMLWidgets
 - [htmlwidgets for R](http://www.htmlwidgets.org/)
@@ -43,6 +48,13 @@
 - [PhosphorJS: Web app helper scripts](http://phosphorjs.github.io/)
 - [daattali/shinyforms](https://github.com/daattali/shinyforms)
 - [daattali/colourpicker](https://github.com/daattali/colourpicker)
+- [Useful packages for Shiny Dev](http://enhancedatascience.com/2017/07/10/the-packages-you-need-for-your-r-shiny-application/)
+- [jQuery UI for Shiny](https://github.com/Yang-Tang/shinyjqui)
+- [Crosstalk (Linking plots)](https://rstudio.github.io/crosstalk/)
+- [Shiny in RMarkdown in Shiny](https://github.com/vnijs/shiny-site)
+- [rclipboard](https://cran.r-project.org/web/packages/rclipboard/index.html)
+- [ropensci/skimr: Inline data info](https://github.com/ropensci/skimr)
 
-## Other Viz Apps
+## Other Viz Apps/Packages
 - [Deducer (R GUI)](http://www.deducer.org/pmwiki/index.php?n=Main.DeducerManual)
+- [jsxgraph/jsxgraph](https://github.com/jsxgraph/jsxgraph)
