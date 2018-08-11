@@ -29,9 +29,11 @@
 ## HTMLWidgets
 - [htmlwidgets for R](http://www.htmlwidgets.org/)
 - [Writing HTMLWidgets](https://deanattali.com/blog/htmlwidgets-tips)
+- [Simple HTMLWidget by Attali](https://github.com/daattali/timevisBasic)
 
 ## Tools and Packages
 - [PhosphorJS: Web app helper scripts](http://phosphorjs.github.io/)
+- [daattali/shinyForms](https://github.com/daattali/shinyforms)
 
 ## Other Viz Apps
 - [Deducer (R GUI)](http://www.deducer.org/pmwiki/index.php?n=Main.DeducerManual)
