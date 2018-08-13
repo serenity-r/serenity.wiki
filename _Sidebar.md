@@ -24,6 +24,7 @@
 - [Effective Reactive Programming (Videos)](https://www.rstudio.com/resources/videos/effective-reactive-programming/)
 - [Reactive discussion](https://github.com/rstudio/shiny/issues/1496)
 ### Shiny: Tips & Tricks
+- [daattali/advanced-shiny](https://github.com/daattali/advanced-shiny)
 - [onStaticRenderComplete: Execute JavaScript code after static render](https://rdrr.io/cran/htmlwidgets/man/onStaticRenderComplete.html)
 - [Sending data from client to server and back using shiny](https://ryouready.wordpress.com/2013/11/20/sending-data-from-client-to-server-and-back-using-shiny/)
 - [Which Shiny hammer to use?](https://stackoverflow.com/questions/37992147/r-shiny-which-hammer-straight-shiny-flexdashboard-or-shinydashboard)
