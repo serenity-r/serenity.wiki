@@ -31,6 +31,7 @@
 - [Images in selectInput labels](https://shiny.rstudio.com/gallery/selectize-rendering-methods.html)
 ### Shiny: Advanced
 - [Debugging in Shiny](https://shiny.rstudio.com/articles/debugging.html)
+- [How to modify JS -> R data using registerInputHandler](https://gist.github.com/mdlama/bae17473fa43f48402c44779c9ea4764)
 - [Session clientData](http://shiny.rstudio.com/articles/client-data.html)
 - [Adding functions to custom input bindings](https://shiny.rstudio.com/gallery/custom-input-bindings.html)
 - [R Shiny Modules](https://shiny.rstudio.com/articles/modules.html)
