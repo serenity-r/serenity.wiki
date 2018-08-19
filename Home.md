@@ -1,6 +1,16 @@
 # Notes
 For now this wiki will be general notes and ideas.  Structure will come later as needed!
 
+## Future blogs
+
+* Shiny reactivity easiest when all app state can be captured by UI (i.e. UI change -> changed state -> reactives that respond).  
+  * DON'T SAVE STATE IN SERVER!!
+  * Example: All inputs should correspond to only ONE aspect of state (i.e. do not reuse). Aesthetic inputs for each layer should be unique.
+  * Include use of reactive values
+* How debugging corresponds to execution scheduling and flushing.  Invalidation step not captured (inputs -> outputs), but flushing DOES get captured (outputs -> inputs).  Create a reprex for this.
+* Big pitfall to debugging: isolate your debugging code, or the act of observing changes the system (see "observer effect")
+* Persistent inputs (see reprex) 
+
 ## Wireframing
 Currently choosing between the following wireframing tools:
 * [Moqups](https://moqups.com/)
