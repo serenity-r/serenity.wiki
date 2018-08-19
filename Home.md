@@ -10,6 +10,7 @@ For now this wiki will be general notes and ideas.  Structure will come later as
 * How debugging corresponds to execution scheduling and flushing.  Invalidation step not captured (inputs -> outputs), but flushing DOES get captured (outputs -> inputs).  Create a reprex for this.
 * Big pitfall to debugging: isolate your debugging code, or the act of observing changes the system (see "observer effect")
 * Persistent inputs (see reprex) 
+* Input changes from JS -> R via onInputChange occur AFTER all reactivity complete (makes sense - reactivity is already flushing previous input changes) [See [here](https://shiny.rstudio.com/articles/communicating-with-js.html) and _look for article on this_)
 
 ## Wireframing
 Currently choosing between the following wireframing tools:
