@@ -24,6 +24,7 @@
 - [Effective Reactive Programming (Videos)](https://www.rstudio.com/resources/videos/effective-reactive-programming/)
 - [Reactive discussion](https://github.com/rstudio/shiny/issues/1496)
 - [Subtle Reactivity Gotchas](https://shinydata.wordpress.com/2015/02/02/a-few-things-i-learned-about-shiny-and-reactive-programming/)
+- [The introduction to Reactive Programming you've been missing](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754)
 ### Shiny: Tips & Tricks
 - [daattali/advanced-shiny](https://github.com/daattali/advanced-shiny)
 - [onStaticRenderComplete: Execute JavaScript code after static render](https://rdrr.io/cran/htmlwidgets/man/onStaticRenderComplete.html)
