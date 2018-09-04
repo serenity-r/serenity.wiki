@@ -1,8 +1,11 @@
 # Useful Links
 
 ## General References
+### R Packages
 - [R Packages](http://r-pkgs.had.co.nz/)
 - [R Package Development (Videos)](https://www.youtube.com/playlist?list=PLk3B5c8iCV-T4LM0mwEyWIunIunLyEjqM)
+- [R Package/Namespace Post](http://www.quantide.com/ramarro-chapter-06/)
+### Other Stuff
 - [R for Data Science](http://r4ds.had.co.nz/)
 - [Tidyverse](http://tidyverse.org/)
 - [Profiling Apps](https://blog.rstudio.org/2016/05/23/profiling-with-rstudio-and-profvis/)
