@@ -42,6 +42,8 @@
 - [R Shiny Modules](https://shiny.rstudio.com/articles/modules.html)
 - [Selectize vs Select](https://shiny.rstudio.com/articles/selectize.html)
 - [binding/unbinding from JS](https://stackoverflow.com/questions/36340402/limit-shiny-unbindall-and-bindall-only-to-and-html-element)
+- [Scoping rules](https://shiny.rstudio.com/articles/scoping.html)
+- [Tuning shiny apps](https://support.rstudio.com/hc/en-us/articles/231874748-Scaling-and-Performance-Tuning-in-RStudio-Connect)
 
 ## ggplot
 - [ggplot2 Main Reference](https://ggplot2.tidyverse.org/)
