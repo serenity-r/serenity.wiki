@@ -46,6 +46,7 @@
 - [binding/unbinding from JS](https://stackoverflow.com/questions/36340402/limit-shiny-unbindall-and-bindall-only-to-and-html-element)
 - [Scoping rules](https://shiny.rstudio.com/articles/scoping.html)
 - [Tuning shiny apps](https://support.rstudio.com/hc/en-us/articles/231874748-Scaling-and-Performance-Tuning-in-RStudio-Connect)
+- [Lazy Loading R Packages in Shiny](https://samhinshaw.com/blog/lazy-loading-r-packages-in-shiny/): Example of Shiny events
 
 ## ggplot
 - [ggplot2 Main Reference](https://ggplot2.tidyverse.org/)
