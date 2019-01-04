@@ -2,10 +2,11 @@
 
 ## General References
 ### R Packages
-- [R Packages](http://r-pkgs.had.co.nz/)
+- [R Packages, by Hadley Wickham](http://r-pkgs.had.co.nz/)
 - [R Package Development (Videos)](https://www.youtube.com/playlist?list=PLk3B5c8iCV-T4LM0mwEyWIunIunLyEjqM)
 - [R Package/Namespace Post](http://www.quantide.com/ramarro-chapter-06/)
 - [Package Dependencies](https://enpiar.com/2017/08/05/should-you-add-a-package-dependency/)
+- [R package primer, by Karl Broman](https://kbroman.org/pkg_primer/)
 ### Other Stuff
 - [R for Data Science](http://r4ds.had.co.nz/)
 - [Tidyverse](http://tidyverse.org/)
