@@ -7,6 +7,7 @@
 - [R Package/Namespace Post](http://www.quantide.com/ramarro-chapter-06/)
 - [Package Dependencies](https://enpiar.com/2017/08/05/should-you-add-a-package-dependency/)
 - [R package primer, by Karl Broman](https://kbroman.org/pkg_primer/)
+- [Licensing](https://choosealicense.com/)
 ### Other Stuff
 - [R for Data Science](http://r4ds.had.co.nz/)
 - [Tidyverse](http://tidyverse.org/)
