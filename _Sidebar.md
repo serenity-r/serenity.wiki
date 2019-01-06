@@ -43,12 +43,15 @@
 - [How to modify JS -> R data using registerInputHandler](https://gist.github.com/mdlama/bae17473fa43f48402c44779c9ea4764)
 - [Session clientData](http://shiny.rstudio.com/articles/client-data.html)
 - [Adding functions to custom input bindings](https://shiny.rstudio.com/gallery/custom-input-bindings.html)
-- [R Shiny Modules](https://shiny.rstudio.com/articles/modules.html)
 - [Selectize vs Select](https://shiny.rstudio.com/articles/selectize.html)
 - [binding/unbinding from JS](https://stackoverflow.com/questions/36340402/limit-shiny-unbindall-and-bindall-only-to-and-html-element)
 - [Scoping rules](https://shiny.rstudio.com/articles/scoping.html)
 - [Tuning shiny apps](https://support.rstudio.com/hc/en-us/articles/231874748-Scaling-and-Performance-Tuning-in-RStudio-Connect)
 - [Lazy Loading R Packages in Shiny](https://samhinshaw.com/blog/lazy-loading-r-packages-in-shiny/): Example of Shiny events
+#### Shiny: Advanced > Shiny Modules
+- [R Shiny Modules](https://shiny.rstudio.com/articles/modules.html)
+- [Dynamic Modules](https://www.zstat.pl/2018/06/19/dynamic-modules-in-shiny---part-ii/)
+- [More dynamic modules](https://gallery.shinyapps.io/insertUI-modules/)
 
 ## ggplot
 - [ggplot2 Main Reference](https://ggplot2.tidyverse.org/)
