@@ -76,6 +76,7 @@
 - [Shiny in RMarkdown in Shiny](https://github.com/vnijs/shiny-site)
 - [rclipboard](https://cran.r-project.org/web/packages/rclipboard/index.html)
 - [ropensci/skimr: Inline data info](https://github.com/ropensci/skimr)
+- [Styler](https://styler.r-lib.org/)
 
 ## Other Viz Apps/Packages
 - [Deducer (R GUI)](http://www.deducer.org/pmwiki/index.php?n=Main.DeducerManual)
