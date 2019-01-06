@@ -25,6 +25,7 @@
 - [Dynamic UI](https://shiny.rstudio.com/articles/dynamic-ui.html)
 - [AdminLTE bootstrap](https://adminlte.io/themes/AdminLTE/index2.html)
 - [Style your apps with CSS](https://shiny.rstudio.com/articles/css.html)
+- [Best Practices: Shiny Development](https://community.rstudio.com/t/best-practices-shiny-development/1694)
 ### Shiny: Reactivity
 - [Reactivity: An Overview](https://shiny.rstudio.com/articles/reactivity-overview.html)
 - [Effective Reactive Programming (Videos)](https://www.rstudio.com/resources/videos/effective-reactive-programming/)
