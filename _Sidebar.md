@@ -82,3 +82,6 @@
 ## Other Viz Apps/Packages
 - [Deducer (R GUI)](http://www.deducer.org/pmwiki/index.php?n=Main.DeducerManual)
 - [jsxgraph/jsxgraph](https://github.com/jsxgraph/jsxgraph)
+
+## Licensing
+- [R Packages](https://github.com/ropensci/unconf17/issues/32)
