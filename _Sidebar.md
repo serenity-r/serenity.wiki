@@ -83,5 +83,9 @@
 - [Deducer (R GUI)](http://www.deducer.org/pmwiki/index.php?n=Main.DeducerManual)
 - [jsxgraph/jsxgraph](https://github.com/jsxgraph/jsxgraph)
 
+## Accessibility
+- [Making the Web Accessible](https://www.w3.org/WAI/)
+- [Making Shiny apps accessible](https://community.rstudio.com/t/making-shiny-apps-accessible-for-all-humans/8458/2)
+
 ## Licensing
 - [R Packages](https://github.com/ropensci/unconf17/issues/32)
