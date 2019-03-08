@@ -84,6 +84,7 @@
 - [jsxgraph/jsxgraph](https://github.com/jsxgraph/jsxgraph)
 
 ## Accessibility
+- [Building New Paths To Accessibility](http://diagramcenter.org/)
 - [Making the Web Accessible](https://www.w3.org/WAI/)
 - [Making Shiny apps accessible](https://community.rstudio.com/t/making-shiny-apps-accessible-for-all-humans/8458/2)
 - [Accessible Drag-and-Drop](https://medium.com/salesforce-ux/4-major-patterns-for-accessible-drag-and-drop-1d43f64ebf09)
