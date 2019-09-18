@@ -38,6 +38,7 @@
 - [Sending data from client to server and back using shiny](https://ryouready.wordpress.com/2013/11/20/sending-data-from-client-to-server-and-back-using-shiny/)
 - [Which Shiny hammer to use?](https://stackoverflow.com/questions/37992147/r-shiny-which-hammer-straight-shiny-flexdashboard-or-shinydashboard)
 - [Images in selectInput labels](https://shiny.rstudio.com/gallery/selectize-rendering-methods.html)
+- [Query output object](https://stackoverflow.com/questions/48431845/how-to-get-list-of-all-output-elements-in-r-shiny)
 ### Shiny: Advanced
 - [Debugging in Shiny](https://shiny.rstudio.com/articles/debugging.html)
 - [Including JS](https://shiny.rstudio.com/articles/packaging-javascript.html)
